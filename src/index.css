@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0c10;
+  color: #c5c6c7;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+  color: #ffffff;
+}
+
+.custom-shadow {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.neon-border {
+  border-color: rgba(42, 183, 202, 0.5);
+  box-shadow: 0 0 15px rgba(42, 183, 202, 0.2);
+}
+
+.glow-card:hover {
+  box-shadow: 0 0 30px rgba(42, 183, 202, 0.15);
+  border-color: rgba(42, 183, 202, 0.4);
+}
